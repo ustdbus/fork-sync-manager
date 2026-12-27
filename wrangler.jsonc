@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "fork-sync-manager",
+  "name": "fork-manager",
   "main": "src/index.js",
   "compatibility_date": "2026-12-03",
   "assets": {
@@ -16,7 +16,7 @@
     {
       "binding": "DB",
       "database_name": "fork-sync-manager",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "7715915a-a7a8-4caa-8812-2b54f5967d4f",
       "migrations_dir": "./migrations"
     }
   ],
